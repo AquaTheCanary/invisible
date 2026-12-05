@@ -28,7 +28,7 @@ export default function AuthForm({ mode }: Props) {
   const [error, setError] = useState("");
   const [message, setMessage] = useState("");
 
-  async function establishSession(user: { getIdToken: () => Promise<string> }) {
+  async function establishSession(user: { getIdToken: (forceRefresh?: boolean) => Promise<string> }) {
     const token = await user.getIdToken(true);
     const response = await fetch("/api/auth/session", {
       method: "POST",
