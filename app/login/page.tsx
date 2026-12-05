@@ -19,7 +19,7 @@ export default function Login() {
         <AuthForm mode="login"/>
         <p className="auth-switch">New to Invisible? <Link href="/signup">Create an account</Link></p>
       </div>
-      <div className="auth-legal">SECURE WORKSPACE ACCESS <span>·</span> <Link href="/">INVISIBLE HOME</Link></div>
+      <div className="auth-legal">SECURE WORKSPACE ACCESS <span>·</span> <Link href="/privacy">PRIVACY</Link> <span>·</span> <Link href="/terms">TERMS</Link></div>
     </section>
   </main>;
 }
