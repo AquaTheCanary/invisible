@@ -19,7 +19,7 @@ export default function Signup() {
         <AuthForm mode="signup"/>
         <p className="auth-switch">Already have an account? <Link href="/login">Sign in</Link></p>
       </div>
-      <div className="auth-legal">BY CONTINUING YOU AGREE TO OUR <span>·</span> <Link href="/">TERMS & PRIVACY</Link></div>
+      <div className="auth-legal">BY CONTINUING YOU AGREE TO OUR <span>·</span> <Link href="/terms">TERMS</Link> <span>·</span> <Link href="/privacy">PRIVACY POLICY</Link></div>
     </section>
   </main>;
 }
